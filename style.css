@@ -91,7 +91,9 @@ body {
 
 h1, h2, p { margin: 0; }
 h1, h2, h3, h4, h5, h6, .t-h1, .t-h2, .t-h3, .t-h4,
-.label, .t-label, .job__company, .edu__name, .preloader__text, button, .btn {
+.job__company, .edu__name, .preloader__text, button, .btn,
+.site-bar__link, .about__grid, .stat__num, .skill.skill--case,
+.case-meta__item .value, .result-item__num {
   font-family: var(--font-display);
 }
 a { color: inherit; text-decoration: none; }
@@ -147,6 +149,7 @@ body, .t-big, .case__desc {
 .skill-tip__title, .skill-tip__list, .media__hint b { font-weight: var(--text-w-medium); }
 /* Label — Small строчными: «Кратко», «Итоги», «Опыт работы»… */
 .t-label, .label {
+  font-family: var(--font-text);
   font-size: var(--label-size); line-height: var(--label-lh);
   font-weight: 700; letter-spacing: var(--label-ls); text-transform: lowercase;
 }
