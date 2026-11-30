@@ -15,7 +15,7 @@
       rel="stylesheet"
     />
     <link rel="icon" type="image/png" href="images/favicon.png" />
-    <link rel="stylesheet" href="style.css?v=c58f3ea0c520" />
+    <link rel="stylesheet" href="style.css?v=3f9a3281cd42" />
     <style>
       /* =========================================================
        Доп. стили только для страницы кейса «Процессы команды».
@@ -28,9 +28,8 @@
         --case-accent: #245bf3;
       }
 
-      /* кнопки по умолчанию не наследуют шрифт страницы (брали системный Arial) */
+      /* Трекинг кнопок совпадает с текстом вокруг них. */
       button {
-        font-family: inherit;
         letter-spacing: inherit;
       }
 
@@ -619,6 +618,7 @@
         background: var(--tag-bg);
         color: var(--black);
         font: inherit;
+        font-family: var(--font-display);
         cursor: pointer;
       }
       .image-modal__close:hover {

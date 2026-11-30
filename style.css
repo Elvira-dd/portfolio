@@ -1,6 +1,6 @@
 /* =========================================================
    Портфолио — Эльвира Галиева
-   Дизайн-система: Lebowski by Pragmatica, серый #6B6B6B, скругления 10 / 16 / 20 px
+   Дизайн-система: Lebowski by Pragmatica и CoFo Sans, серый #6B6B6B, скругления 10 / 16 / 20 px
    ========================================================= */
 
 /* ---------- Шрифт Lebowski by Pragmatica ----------
@@ -22,7 +22,25 @@
   font-weight: 700; font-style: normal; font-display: swap;
 }
 
+@font-face {
+  font-family: "CoFo Sans";
+  src: url("fonts/CoFoSans-Regular.woff") format("woff");
+  font-weight: 400; font-style: normal; font-display: swap;
+}
+@font-face {
+  font-family: "CoFo Sans";
+  src: url("fonts/CoFoSans-Medium.woff") format("woff");
+  font-weight: 500; font-style: normal; font-display: swap;
+}
+@font-face {
+  font-family: "CoFo Sans";
+  src: url("fonts/CoFoSans-Bold.woff") format("woff");
+  font-weight: 700; font-style: normal; font-display: swap;
+}
+
 :root {
+  --font-text: "CoFo Sans", "Inter", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  --font-display: "Lebowski by Pragmatica", var(--font-text);
   --black: #000;
   --text: #111;
   --gray: #6B6B6B;          /* вторичный текст */
@@ -66,12 +84,16 @@ body {
   margin: 0;
   background: var(--white);
   color: var(--text);
-  font-family: "Lebowski by Pragmatica", "Inter", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  font-family: var(--font-text);
   -webkit-font-smoothing: antialiased;
   overflow-wrap: break-word;
 }
 
 h1, h2, p { margin: 0; }
+h1, h2, h3, h4, h5, h6, .t-h1, .t-h2, .t-h3, .t-h4,
+.label, .t-label, .job__company, .edu__name, .preloader__text, button, .btn {
+  font-family: var(--font-display);
+}
 a { color: inherit; text-decoration: none; }
 
 /* =========================================================
@@ -156,7 +178,7 @@ body, .t-big, .case__desc {
   white-space: nowrap;
   transition: opacity .15s, background .15s, color .15s;
 }
-button.btn { font-family: inherit; font-size: inherit; letter-spacing: inherit; cursor: pointer; }
+button.btn { font-size: inherit; letter-spacing: inherit; cursor: pointer; }
 .btn--dark { background: var(--black); color: var(--white); border: 1px solid var(--black); }
 .btn--dark:hover { opacity: .8; }
 .btn--outline { background: var(--white); color: var(--black); border: 1px solid var(--black); }
@@ -532,7 +554,7 @@ body.intro-locked { overflow: hidden; }
 .contacts__link {
   display: inline-flex; align-items: center; gap: 14px;
   padding: 0; border: 0; background: none; cursor: pointer;
-  font: inherit; color: var(--black); text-align: left;
+  font: inherit; font-family: var(--font-display); color: var(--black); text-align: left;
   font-size: var(--h2-size); line-height: var(--h2-lh);
   font-weight: var(--h2-w); letter-spacing: var(--h2-ls);
   transition: opacity .15s;
