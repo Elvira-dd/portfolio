@@ -15,7 +15,7 @@
       rel="stylesheet"
     />
     <link rel="icon" type="image/png" href="images/favicon.png" />
-    <link rel="stylesheet" href="style.css?v=98c04280e9a4" />
+    <link rel="stylesheet" href="style.css?v=cc1ffbc23615" />
     <style>
       /* =========================================================
        Доп. стили только для страницы кейса «Процессы команды».
@@ -26,11 +26,6 @@
       /* акцентный цвет — только для этого кейса (на сайте --accent остаётся прежним) */
       :root {
         --case-accent: #245bf3;
-      }
-
-      /* Трекинг кнопок совпадает с текстом вокруг них. */
-      button {
-        letter-spacing: inherit;
       }
 
       /* ---------- шапка кейса ---------- */
@@ -97,7 +92,6 @@
         font-size: var(--h4-size);
         line-height: var(--h4-lh);
         font-weight: var(--h4-w);
-        letter-spacing: var(--h4-ls);
         color: var(--black);
       }
 
@@ -308,7 +302,6 @@
         font-size: calc(var(--h3-size) * 1.3);
         line-height: 1.05;
         font-weight: var(--h3-w);
-        letter-spacing: var(--h3-ls);
       }
       .chapter--major {
         padding-top: 136px;
@@ -330,7 +323,6 @@
         font-size: calc(var(--h2-size) * 1.3);
         line-height: var(--h2-lh);
         font-weight: var(--h2-w);
-        letter-spacing: var(--h2-ls);
         color: var(--black);
         max-width: 18ch;
       }
@@ -619,6 +611,7 @@
         color: var(--black);
         font: inherit;
         font-family: var(--font-display);
+        letter-spacing: 0;
         cursor: pointer;
       }
       .image-modal__close:hover {
