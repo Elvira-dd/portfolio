@@ -35,7 +35,7 @@ const EXTENSIONS = ["jpg", "jpeg", "png", "webp", "svg"];
       list — список программ, который всплывает при наведении вместо превью кейса.
       Если превью не нужно, поставь case: null. */
 const SKILLS = [
-  { name: "Design Management",               case: "case-process" },
+  { name: "Design Leadership",               case: "case-process" },
   { name: "Design Ops",                      case: "case-process" },
   { name: "Дизайн-ревью",                    case: "case-process" },
   { name: "Cross-functional Collaboration",  case: "case-process" },
