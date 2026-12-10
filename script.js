@@ -4,7 +4,7 @@
 
 /* 1. Ссылки. Замени "#" на свои адреса. */
 const LINKS = {
-  cv:        "cv/Elvira-Galieva-CV.pdf",   // PDF лежит в репозитории, открывается в новой вкладке
+  cv:        "cv/Elvira-Galieva-Design-Manager.pdf",   // PDF лежит в репозитории, открывается в новой вкладке
   telegram:  "https://t.me/el_desdiva",
   email:     "elvira.des.dev@yandex.ru",   // копируется в буфер обмена по клику
 
@@ -35,7 +35,7 @@ const EXTENSIONS = ["jpg", "jpeg", "png", "webp", "svg"];
       list — список программ, который всплывает при наведении вместо превью кейса.
       Если превью не нужно, поставь case: null. */
 const SKILLS = [
-  { name: "Design Leadership",               case: "case-process" },
+  { name: "Design Management",               case: "case-process" },
   { name: "Design Ops",                      case: "case-process" },
   { name: "Дизайн-ревью",                    case: "case-process" },
   { name: "Cross-functional Collaboration",  case: "case-process" },
